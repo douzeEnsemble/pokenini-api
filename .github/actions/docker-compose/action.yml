@@ -19,7 +19,7 @@ runs:
       uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6
       with:
         path: /tmp/docker-images-cache/images.tar
-        key: docker-images-${{ runner.os }}-${{ hashFiles('.docker/php/Dockerfile', '.docker/php/conf.d/**', '.docker/moco/Dockerfile', 'docker-compose.yaml') }}-${{ env.APP_UID }}-${{ env.APP_GID }}
+        key: docker-images-${{ runner.os }}-${{ hashFiles('.github/actions/docker-compose/action.yml', '.docker/php/Dockerfile', '.docker/php/conf.d/**', '.docker/moco/Dockerfile', 'docker-compose.yaml') }}-${{ env.APP_UID }}-${{ env.APP_GID }}
 
     - name: Load cached Docker images
       if: steps.docker-images-cache.outputs.cache-hit == 'true'
@@ -59,7 +59,7 @@ runs:
       shell: bash
       run: |
         mkdir -p /tmp/docker-images-cache
-        docker save $(docker compose config --images php moco.sheets.int moco.sheets.test) -o /tmp/docker-images-cache/images.tar || true
+        docker save $(docker compose config --images | grep -v '^selenium/' | sort -u) -o /tmp/docker-images-cache/images.tar || true
 
     - name: Save Docker images archive cache (upload)
       if: steps.docker-images-cache.outputs.cache-hit != 'true'
