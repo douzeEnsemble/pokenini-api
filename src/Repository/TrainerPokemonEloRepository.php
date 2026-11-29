@@ -279,7 +279,7 @@ class TrainerPokemonEloRepository extends ServiceEntityRepository
             'win_count_max' => $result['win_count_max'] ?? 0,
             'under_max_view_count' => $result['under_max_view_count'] ?? 0,
             'max_view_count' => $result['max_view_count'] ?? 0,
-            'dex_total_count' => $result['dex_total_count'] ?? 0,
+            'dex_total_count' => $result['dex_total_count'],
         ];
     }
 }
