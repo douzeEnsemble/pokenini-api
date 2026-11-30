@@ -32,7 +32,7 @@ final class TrainerDexLinkServiceTest extends TestCase
             ->willReturn([['id' => 'link-1']])
         ;
 
-        $trainerDexRepository = $this->createMock(TrainerDexRepository::class);
+        $trainerDexRepository = $this->createStub(TrainerDexRepository::class);
 
         $service = new TrainerDexLinkService($linkRepository, $trainerDexRepository);
 
@@ -59,7 +59,7 @@ final class TrainerDexLinkServiceTest extends TestCase
     #[Test]
     public function createRejectsUnknownSourceDex(): void
     {
-        $linkRepository = $this->createMock(TrainerDexLinkRepository::class);
+        $linkRepository = $this->createStub(TrainerDexLinkRepository::class);
 
         $trainerDexRepository = $this->createMock(TrainerDexRepository::class);
         $trainerDexRepository->expects($this->once())
@@ -80,7 +80,7 @@ final class TrainerDexLinkServiceTest extends TestCase
     {
         $source = new TrainerDex();
 
-        $linkRepository = $this->createMock(TrainerDexLinkRepository::class);
+        $linkRepository = $this->createStub(TrainerDexLinkRepository::class);
 
         $trainerDexRepository = $this->createMock(TrainerDexRepository::class);
         $trainerDexRepository->expects($this->exactly(2))
@@ -112,7 +112,7 @@ final class TrainerDexLinkServiceTest extends TestCase
         ;
         $linkRepository->expects($this->never())->method('insert');
 
-        $trainerDexRepository = $this->createMock(TrainerDexRepository::class);
+        $trainerDexRepository = $this->createStub(TrainerDexRepository::class);
         $trainerDexRepository->method('findOneBy')->willReturnOnConsecutiveCalls($source, $target);
 
         $service = new TrainerDexLinkService($linkRepository, $trainerDexRepository);
@@ -140,7 +140,7 @@ final class TrainerDexLinkServiceTest extends TestCase
             )
         ;
 
-        $trainerDexRepository = $this->createMock(TrainerDexRepository::class);
+        $trainerDexRepository = $this->createStub(TrainerDexRepository::class);
         $trainerDexRepository->method('findOneBy')->willReturnOnConsecutiveCalls($source, $target);
 
         $service = new TrainerDexLinkService($linkRepository, $trainerDexRepository);
@@ -161,7 +161,7 @@ final class TrainerDexLinkServiceTest extends TestCase
         ]);
         $linkRepository->expects($this->never())->method('insert');
 
-        $trainerDexRepository = $this->createMock(TrainerDexRepository::class);
+        $trainerDexRepository = $this->createStub(TrainerDexRepository::class);
         $trainerDexRepository->method('findOneBy')->willReturnOnConsecutiveCalls($source, $target);
 
         $service = new TrainerDexLinkService($linkRepository, $trainerDexRepository);
@@ -191,7 +191,7 @@ final class TrainerDexLinkServiceTest extends TestCase
             })
         ;
 
-        $trainerDexRepository = $this->createMock(TrainerDexRepository::class);
+        $trainerDexRepository = $this->createStub(TrainerDexRepository::class);
         $trainerDexRepository->method('findOneBy')->willReturnOnConsecutiveCalls($source, $target);
 
         $service = new TrainerDexLinkService($linkRepository, $trainerDexRepository);
@@ -213,7 +213,7 @@ final class TrainerDexLinkServiceTest extends TestCase
             ->with('trainer-1', 'link-1')
         ;
 
-        $trainerDexRepository = $this->createMock(TrainerDexRepository::class);
+        $trainerDexRepository = $this->createStub(TrainerDexRepository::class);
 
         $service = new TrainerDexLinkService($linkRepository, $trainerDexRepository);
 
