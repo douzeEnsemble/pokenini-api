@@ -89,6 +89,7 @@ final class ColorGameServiceRoundsTest extends TestCase
         $game = ['id' => self::GAME_ID, 'is_shiny' => true];
 
         $this->repository
+            ->expects($this->once())
             ->method('getGame')
             ->willReturn($game)
         ;

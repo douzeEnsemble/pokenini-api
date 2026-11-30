@@ -29,11 +29,11 @@ final class DexPokemonAvailabilityCalculatorTest extends TestCase
     public function resetExpressionLanguageCacheReplacesTheInstance(): void
     {
         $calculator = new DexPokemonAvailabilityCalculator(
-            $this->createMock(GameBundlesAvailabilitiesService::class),
-            $this->createMock(GameBundlesShiniesAvailabilitiesService::class),
-            $this->createMock(GamesAvailabilitiesService::class),
-            $this->createMock(GamesShiniesAvailabilitiesService::class),
-            $this->createMock(CollectionsAvailabilitiesService::class),
+            $this->createStub(GameBundlesAvailabilitiesService::class),
+            $this->createStub(GameBundlesShiniesAvailabilitiesService::class),
+            $this->createStub(GamesAvailabilitiesService::class),
+            $this->createStub(GamesShiniesAvailabilitiesService::class),
+            $this->createStub(CollectionsAvailabilitiesService::class),
         );
 
         $property = new \ReflectionProperty(DexPokemonAvailabilityCalculator::class, 'expressionLanguage');
