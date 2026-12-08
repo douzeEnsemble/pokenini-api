@@ -1,6 +1,6 @@
 {
     "type": "tools",
     "require": {
-        "seld/jsonlint": "^1.12.2"
+        "seld/jsonlint": "^1.12.3"
     }
 }
