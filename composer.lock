@@ -1291,16 +1291,16 @@
         },
         {
             "name": "google/apiclient-services",
-            "version": "v0.468.0",
+            "version": "v0.469.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/googleapis/google-api-php-client-services.git",
-                "reference": "761ffc3214b8ec3159d710f2fb19df3967c78ad2"
+                "reference": "fa929c6e1cc6a546904c743080b7f1f9c8347c97"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/googleapis/google-api-php-client-services/zipball/761ffc3214b8ec3159d710f2fb19df3967c78ad2",
-                "reference": "761ffc3214b8ec3159d710f2fb19df3967c78ad2",
+                "url": "https://api.github.com/repos/googleapis/google-api-php-client-services/zipball/fa929c6e1cc6a546904c743080b7f1f9c8347c97",
+                "reference": "fa929c6e1cc6a546904c743080b7f1f9c8347c97",
                 "shasum": ""
             },
             "require": {
@@ -1329,10 +1329,10 @@
             ],
             "support": {
                 "issues": "https://github.com/googleapis/google-api-php-client-services/issues",
-                "source": "https://github.com/googleapis/google-api-php-client-services/tree/v0.468.0"
+                "source": "https://github.com/googleapis/google-api-php-client-services/tree/v0.469.0"
             },
-            "time": "2026-11-23T01:00:38+00:00",
-            "published-time": "2026-11-23T01:23:42+00:00"
+            "time": "2026-12-11T03:24:34+00:00",
+            "published-time": "2026-12-11T18:12:08+00:00"
         },
         {
             "name": "google/auth",
