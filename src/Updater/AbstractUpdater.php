@@ -245,7 +245,7 @@ abstract class AbstractUpdater implements UpdaterInterface
     }
 
     /**
-     * @param mixed[] $sqlParameters
+     * @param array<int<0, max>|string, mixed> $sqlParameters
      */
     protected function executeQuery(string $sql, array $sqlParameters = []): void
     {
