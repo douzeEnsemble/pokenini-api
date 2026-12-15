@@ -20,7 +20,7 @@ trait FiltersTrait
     }
 
     /**
-     * @return null[][]|string[][]
+     * @return array<string, array<array-key, null|string>>
      */
     protected function getFiltersParameters(AlbumFilters $filters): array
     {
@@ -35,7 +35,7 @@ trait FiltersTrait
     }
 
     /**
-     * @return ArrayParameterType[]
+     * @return array<string, ArrayParameterType>
      */
     protected function getFiltersTypes(): array
     {
@@ -90,7 +90,7 @@ trait FiltersTrait
     }
 
     /**
-     * @return null[][]|string[][]
+     * @return array<string, array<array-key, null|string>>
      */
     private function getFiltersParametersTypes(AlbumFilters $filters): array
     {
@@ -146,7 +146,7 @@ trait FiltersTrait
     }
 
     /**
-     * @return null[][]|string[][]
+     * @return array<string, array<array-key, null|string>>
      */
     private function getFiltersParametersForms(AlbumFilters $filters): array
     {
@@ -194,7 +194,7 @@ trait FiltersTrait
     }
 
     /**
-     * @return null[][]|string[][]
+     * @return array<string, array<array-key, null|string>>
      */
     private function getFiltersParametersCatchStates(AlbumFilters $filters): array
     {
@@ -270,7 +270,7 @@ trait FiltersTrait
     }
 
     /**
-     * @return null[][]|string[][]
+     * @return array<string, array<array-key, null|string>>
      */
     private function getFiltersParametersGames(AlbumFilters $filters): array
     {
@@ -312,7 +312,7 @@ trait FiltersTrait
     }
 
     /**
-     * @return null[][]|string[][]
+     * @return array<string, array<array-key, null|string>>
      */
     private function getFiltersParametersFamilies(AlbumFilters $filters): array
     {
@@ -357,7 +357,7 @@ trait FiltersTrait
     }
 
     /**
-     * @return null[][]|string[][]
+     * @return array<string, array<array-key, null|string>>
      */
     private function getFiltersParametersCollections(AlbumFilters $filters): array
     {
