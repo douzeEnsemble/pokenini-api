@@ -375,7 +375,7 @@ class PokemonsUpdater extends AbstractUpdater
     /**
      * @param bool[]|int[]|string[] $pokemon
      *
-     * @return int[]|string[]
+     * @return array<string, int|string>
      */
     private function getSqlParametersFromPokemon(array $pokemon): array
     {
