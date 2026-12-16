@@ -12,7 +12,7 @@
         "doctrine/doctrine-bundle": "^3.4.2",
         "doctrine/doctrine-migrations-bundle": "^4.0.1",
         "doctrine/orm": "^3.8.0",
-        "google/apiclient": "^2.20.2",
+        "google/apiclient": "^2.20.3",
         "symfony/browser-kit": "8.2.*",
         "symfony/console": "8.2.*",
         "symfony/doctrine-messenger": "8.2.*",
