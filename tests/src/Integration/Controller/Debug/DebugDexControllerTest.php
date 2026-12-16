@@ -106,8 +106,8 @@ final class DebugDexControllerTest extends AbstractTestControllerApi
         $this->assertNotNull($data);
 
         $this->assertArrayHasKey('pokemons', $data);
-        $this->assertNotEmpty($data['pokemons']);
 
+        // assertContains also checks that the list is not empty
         $slugs = array_column($data['pokemons'], 'slug');
         $this->assertContains('bulbasaur', $slugs);
         $this->assertContains('douze', $slugs);
