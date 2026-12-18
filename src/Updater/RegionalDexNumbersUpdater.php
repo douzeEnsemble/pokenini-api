@@ -248,7 +248,7 @@ class RegionalDexNumbersUpdater extends AbstractUpdater
      */
     private function getRegions(): array
     {
-        if (null != $this->regionsCache) {
+        if (null !== $this->regionsCache) {
             return $this->regionsCache;
         }
 

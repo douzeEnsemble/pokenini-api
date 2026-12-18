@@ -243,7 +243,7 @@ class GamesAvailabilitiesUpdater extends AbstractUpdater
      */
     private function getGames(): array
     {
-        if (null != $this->gamesCache) {
+        if (null !== $this->gamesCache) {
             return $this->gamesCache;
         }
 
