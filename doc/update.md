@@ -4,7 +4,7 @@
 
 | Dépendance | Version actuelle | Action recommandée |
 |-----------|-----------------|-------------------|
-| `php` | `>=8.6.0` (8.6.0 en prod) | OK — PHP 8.6.0 actif |
+| `php` | `>=8.6.1` (8.6.1 en prod) | OK — PHP 8.6.1 actif |
 | `doctrine/doctrine-bundle` | `^3.2.2` | Surveiller — Doctrine 4.x en préparation |
 | `doctrine/doctrine-migrations-bundle` | `^4.0.0` | OK |
 | `doctrine/orm` | `^3.6.3` | OK |
