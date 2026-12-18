@@ -32,6 +32,6 @@ trait HasDexAvailabilityTrait
             ]
         )->fetchOne();
 
-        return 0 !== (int) $count;
+        return 0 !== $count;
     }
 }
