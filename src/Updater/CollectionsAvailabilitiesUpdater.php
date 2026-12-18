@@ -243,7 +243,7 @@ class CollectionsAvailabilitiesUpdater extends AbstractUpdater
      */
     private function getCollections(): array
     {
-        if (null != $this->collectionsCache) {
+        if (null !== $this->collectionsCache) {
             return $this->collectionsCache;
         }
 
