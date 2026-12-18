@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "909e68101b55e0c3f3b099dc2e661f6a",
+    "content-hash": "48f42cd0c16fd4bcecae0d630e73cf53",
     "packages": [
         {
             "name": "phar-io/version",
@@ -343,7 +343,7 @@
     "prefer-stable": false,
     "prefer-lowest": false,
     "platform": {
-        "php": ">=8.6.0",
+        "php": ">=8.6.1",
         "ext-apcu": "*",
         "ext-ctype": "*",
         "ext-dom": "*",
