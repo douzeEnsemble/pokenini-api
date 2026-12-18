@@ -30,6 +30,6 @@ trait HasPokemonAvailabilitiesTrait
             ]
         )->fetchOne();
 
-        return 0 != $count;
+        return 0 !== (int) $count;
     }
 }

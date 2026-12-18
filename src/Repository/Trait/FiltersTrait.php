@@ -176,7 +176,7 @@ trait FiltersTrait
             $query .= ' AND (cs.slug IN(:filter_catch_states)';
             if (
                 $filters->catchStates->hasNull()
-                || in_array('no', $filters->catchStates->extract())
+                || in_array('no', $filters->catchStates->extract(), true)
             ) {
                 $query .= ' OR cs.slug IS NULL';
             }
@@ -184,7 +184,7 @@ trait FiltersTrait
         }
         if ($filters->catchStates->negativeValues) {
             $query .= ' AND (cs.slug NOT IN(:filter_catch_states_negative)';
-            if (!in_array('no', $filters->catchStates->extractNegatives())) {
+            if (!in_array('no', $filters->catchStates->extractNegatives(), true)) {
                 $query .= ' OR cs.slug IS NULL';
             }
             $query .= ')';

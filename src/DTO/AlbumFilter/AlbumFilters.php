@@ -122,7 +122,7 @@ final class AlbumFilters
          * @var array<int, null|string> $newData
          */
         $newData = array_map(
-            fn ($value) => ('null' == $value) ? null : $value,
+            fn ($value) => ('null' === $value) ? null : $value,
             $cleanData
         );
 
